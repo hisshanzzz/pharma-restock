@@ -1,0 +1,3 @@
+Average miss on the test set, in units over 14 days
+same as last 14 days: all 26.8, paracetamol 65.4
+half of last 28 days: all 19.5, paracetamol 39.4
